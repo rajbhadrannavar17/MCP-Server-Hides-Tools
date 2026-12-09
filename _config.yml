@@ -1,4 +1,4 @@
-title: "Hidden tools without restrictions"
+title: "PortSwigger Lab Notes"
 description: "Show why hiding an MCP tool from discovery does not enforce authorization."
 url: "https://rajbhadrannavar17.github.io"
 baseurl: "/mcp-server-hides-tools"
