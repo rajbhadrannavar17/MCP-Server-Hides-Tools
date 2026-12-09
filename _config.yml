@@ -1,0 +1,6 @@
+title: "Hidden tools without restrictions"
+description: "Show why hiding an MCP tool from discovery does not enforce authorization."
+url: "https://rajbhadrannavar17.github.io"
+baseurl: "/mcp-server-hides-tools"
+markdown: kramdown
+permalink: pretty
