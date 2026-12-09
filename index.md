@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Hidden tools without restrictions"
-description: "Show why hiding an MCP tool from discovery does not enforce authorization."
+title: "MCP Server Hides Tools Without Restricting Them"
+description: "PortSwigger walkthrough explaining why omitting MCP tools from discovery is not authorization and how the lab demonstrates the missing server-side check."
 permalink: /
 ---
 

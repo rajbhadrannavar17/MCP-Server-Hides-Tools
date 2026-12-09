@@ -1,5 +1,5 @@
-# Hidden tools without restrictions
+# MCP Server Hides Tools Without Restricting Them
 
-Show why hiding an MCP tool from discovery does not enforce authorization.
+PortSwigger walkthrough explaining why omitting MCP tools from discovery is not authorization and how the lab demonstrates the missing server-side check.
 
-[https://rajbhadrannavar17.github.io/mcp-server-hides-tools/](https://rajbhadrannavar17.github.io/mcp-server-hides-tools/)
+[https://rajbhadrannavar17.github.io/MCP-Server-Hides-Tools/](https://rajbhadrannavar17.github.io/MCP-Server-Hides-Tools/)

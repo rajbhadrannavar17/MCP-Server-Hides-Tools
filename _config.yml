@@ -1,6 +1,6 @@
 title: "PortSwigger Lab Notes"
-description: "Show why hiding an MCP tool from discovery does not enforce authorization."
+description: "PortSwigger walkthrough explaining why omitting MCP tools from discovery is not authorization and how the lab demonstrates the missing server-side check."
 url: "https://rajbhadrannavar17.github.io"
-baseurl: "/mcp-server-hides-tools"
+baseurl: "/MCP-Server-Hides-Tools"
 markdown: kramdown
 permalink: pretty
